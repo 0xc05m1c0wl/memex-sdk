@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security issue
+    url: mailto:0xc05m1c0wl@gmail.com
+    about: Use private email for vulnerabilities or leaked credentials.

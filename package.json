@@ -1,0 +1,66 @@
+{
+  "name": "memex-sdk",
+  "version": "0.1.0",
+  "description": "Unofficial TypeScript SDK for the MemeX platform (app.memex.xyz)",
+  "author": "0xc05m1c0w",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/0xc05m1c0wl/memex-sdk.git"
+  },
+  "homepage": "https://github.com/0xc05m1c0wl/memex-sdk",
+  "bugs": {
+    "url": "https://github.com/0xc05m1c0wl/memex-sdk/issues"
+  },
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/index.d.ts",
+        "default": "./dist/index.js"
+      },
+      "require": {
+        "types": "./dist/index.d.cts",
+        "default": "./dist/index.cjs"
+      }
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "validate": "pnpm lint && pnpm typecheck && pnpm test && pnpm build",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "memex",
+    "mrc-20",
+    "sdk",
+    "api",
+    "web3"
+  ],
+  "engines": {
+    "node": "^20.0.0 || ^22.0.0 || >=24.0.0"
+  },
+  "packageManager": "pnpm@10.11.0",
+  "devDependencies": {
+    "@eslint/js": "^9.37.0",
+    "@types/node": "^25.5.0",
+    "eslint": "^9.37.0",
+    "globals": "^16.4.0",
+    "tsup": "^8.5.1",
+    "typescript-eslint": "^8.46.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.0"
+  }
+}
